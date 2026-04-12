@@ -16,5 +16,17 @@ For those people(like me) that don't want to pay for Vibe Coding to scan the who
 2. * *Open：Left side of part is the Folder Path
    * Right side of part will show all the Code Files inside the Folder that you click at Left side
 3. Select the File that you want to add into .txt
-4. Press "Import .txt" Button and set the place you want to put the .txt File 
+4. Press "Import .txt" Button and set the place you want to put .txt File 
+5. Check the .txt File makesure all the Code Files you select is fully inside.
+Typesetting inside .txt File：
+```
+example_1.py :
+print("Hello World")
 
+example_2.cpp :
+#include <iostream>
+
+int main(){
+    cout << "Hello World";
+}
+```
