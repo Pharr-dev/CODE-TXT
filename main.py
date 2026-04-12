@@ -7,7 +7,7 @@ from PyQt6.QtWidgets import (
     QPushButton, QLabel, QCheckBox, QFrame, QListWidgetItem, QLineEdit,
     QFileDialog, QMessageBox, QDialog,
 )
-from PyQt6.QtGui import QFileSystemModel
+from PyQt6.QtGui import QFileSystemModel, QCursor
 from PyQt6.QtCore import Qt
 
 class SelectedListDialog(QDialog):
@@ -59,7 +59,7 @@ class SelectedListDialog(QDialog):
         """)
         
         close_btn.clicked.connect(self.accept)
-        close_btn.clicked.connect(self.accept)
+        
         layout.addWidget(close_btn)
 
     def on_item_clicked(self, item):
@@ -138,7 +138,6 @@ class CodeMergerApp(QMainWindow):
         self.project_list = QListWidget()
         
         self.project_list.setStyleSheet("QListWidget::item { height: 35px; }")
-        self.project_list.setStyleSheet("QListWidget::item { height: 35px; }")
         
         right_layout.addWidget(self.project_list)
         splitter.addWidget(self.right_widget)
@@ -206,7 +205,7 @@ class CodeMergerApp(QMainWindow):
 
     def on_list_item_clicked(self, item):
         
-        local_pos = self.project_list.viewport().mapFromGlobal(sys.modules['PyQt6.QtGui'].QCursor.pos())
+        local_pos = self.project_list.viewport().mapFromGlobal(QCursor.pos())
         
         if local_pos.x() > 30:
             new_state = Qt.CheckState.Unchecked if item.checkState() == Qt.CheckState.Checked else Qt.CheckState.Checked
