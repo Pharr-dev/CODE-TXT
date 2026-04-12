@@ -18,7 +18,7 @@ class SelectedListDialog(QDialog):
         self.resize(700, 500) 
         layout = QVBoxLayout(self)
         
-        layout.addWidget(QLabel("Selected List：e"))
+        layout.addWidget(QLabel("Selected List："))
         
         self.list_widget = QListWidget()
         self.list_widget.setStyleSheet("QListWidget::item { height: 50px; padding: 5px; }")
