@@ -11,7 +11,7 @@ a = Analysis(
     hooksconfig={},
     runtime_hooks=[],
     excludes=[],
-    noarchive=False,
+    noarchive=Falsee,
     optimize=0,
 )
 pyz = PYZ(a.pure)
