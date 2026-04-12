@@ -10,7 +10,11 @@ For those people(like me) that don't want to pay for Vibe Coding to scan the who
 ## Language : Python 3.14.4
 
 ## Tutorial
-1. Download CODE TXT.exe in Release and Open It
+1. Download CODE TXT.exe in Release
 > [!IMPORTANT]
 > **Windows Defender Warning:** > If you encounter a "Windows protected your PC" message, please click on **"More info"** and then **"Run anyway"**. This happens because the application is not signed with a paid developer certificate.
+2. * *Open：Left side of part is the Folder Path
+   * Right side of part will show all the Code Files inside the Folder that you click at Left side
+3. Select the File that you want to add into .txt
+4. Press "Import .txt" Button and set the place you want to put the .txt File 
 
