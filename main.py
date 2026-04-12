@@ -181,8 +181,9 @@ class CodeMergerApp(QMainWindow):
         
         try:
             items = os.listdir(path)
-            valid_extensions = ('.py', '.js', '.cpp', '.h', '.java', '.html', '.css', '.txt', '.cs', '.php', '.c', '.swift', '.kt', '.gd')
-            
+            valid_extensions = ('.py', '.js', '.cpp', '.c', '.java', '.html', '.css', '.txt', '.cs', '.php', '.h', '.swift', '.kt', '.gd', '.ts', '.json') 
+                               # ^ Add Filename Extension here
+
             for item in items:
                 full_item_path = os.path.join(path, item)
                 if os.path.isfile(full_item_path) and item.lower().endswith(valid_extensions):
