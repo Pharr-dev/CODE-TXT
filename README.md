@@ -18,7 +18,8 @@ For those people(like me) that don't want to pay for Vibe Coding to scan the who
 3. Select the File that you want to add into .txt
 4. Press "Import .txt" Button and set the place you want to put .txt File 
 5. Check the .txt File makesure all the Code Files you select is fully inside.
-Typesetting inside .txt File：
+
+## Typesetting inside .txt File：
 ```
 example_1.py :
 print("Hello World")
